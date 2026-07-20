@@ -1,0 +1,161 @@
+.report-section{
+
+    padding:140px 0;
+
+    background:#ffffff;
+
+}
+
+.report-card{
+
+    max-width:950px;
+
+    margin:auto;
+
+    padding:90px 8%;
+
+    background:linear-gradient(
+        135deg,
+        #173B2B 0%,
+        #2E7D32 100%
+    );
+
+    border-radius:40px;
+
+    color:white;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.report-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    top:-220px;
+
+    right:-150px;
+
+}
+
+.report-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+
+    height:350px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.04);
+
+    bottom:-180px;
+
+    left:-120px;
+
+}
+
+.report-badge{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(10px);
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.report-card h2{
+
+    font-size:clamp(2.5rem,5vw,4.5rem);
+
+    font-weight:800;
+
+    line-height:1.05;
+
+    margin-bottom:30px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.report-card p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+    opacity:.9;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.report-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    margin-top:45px;
+
+    padding:18px 40px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    background:white;
+
+    color:#2E7D32;
+
+    font-weight:700;
+
+    transition:.35s;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.report-btn:hover{
+
+    background:#E8F5E9;
+
+    color:#173B2B;
+
+    transform:translateY(-5px);
+
+}

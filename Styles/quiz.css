@@ -1,0 +1,213 @@
+.eco-quiz{
+
+    padding:150px 0;
+
+    background:#ffffff;
+
+}
+
+.quiz-header{
+
+    max-width:760px;
+
+    margin:auto;
+
+    margin-bottom:90px;
+
+}
+
+.quiz-tag{
+
+    display:inline-block;
+
+    padding:12px 24px;
+
+    background:#E8F5E9;
+
+    color:#2E7D32;
+
+    border-radius:999px;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+.quiz-header h2{
+
+    font-size:clamp(3rem,6vw,5rem);
+
+    color:#173B2B;
+
+    font-weight:800;
+
+    line-height:1;
+
+    letter-spacing:-2px;
+
+    margin-bottom:25px;
+
+}
+
+.quiz-header p{
+
+    color:#5F6E65;
+
+    font-size:1.2rem;
+
+    line-height:1.9;
+
+}
+
+.quiz-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:#F8FCF8;
+
+    border-radius:35px;
+
+    padding:60px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.05);
+
+}
+
+.question-number{
+
+    color:#43A047;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+}
+
+.quiz-card h3{
+
+    margin:20px 0 50px;
+
+    font-size:2.3rem;
+
+    color:#173B2B;
+
+    font-weight:800;
+
+}
+
+.answers{
+
+    display:grid;
+
+    gap:20px;
+
+}
+
+.answer{
+
+    background:white;
+
+    border:2px solid transparent;
+
+    border-radius:20px;
+
+    padding:24px;
+
+    text-align:left;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    color:#173B2B;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.answer:hover{
+
+    transform:translateX(10px);
+
+    border-color:#43A047;
+
+    box-shadow:0 15px 35px rgba(67,160,71,.12);
+
+}
+
+.answer.correct{
+
+    border-color:#43A047;
+
+}
+
+.answer.wrong{
+
+    border-color:#ECECEC;
+
+}
+
+.quiz-result{
+
+    margin-top:50px;
+
+    padding:35px;
+
+    background:#E8F5E9;
+
+    border-radius:25px;
+
+}
+
+.quiz-result h4{
+
+    color:#2E7D32;
+
+    font-weight:800;
+
+}
+
+.quiz-result p{
+
+    margin:10px 0 0;
+
+    color:#5F6E65;
+
+    line-height:1.8;
+
+}
+
+@media(max-width:768px){
+
+.eco-quiz{
+
+padding:90px 0;
+
+}
+
+.quiz-card{
+
+padding:35px 25px;
+
+}
+
+.quiz-card h3{
+
+font-size:1.8rem;
+
+}
+
+.answer{
+
+padding:20px;
+
+}
+
+}

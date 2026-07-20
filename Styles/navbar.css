@@ -1,0 +1,25 @@
+body{
+    font-family:'Manrope',sans-serif;
+}
+
+.navbar{
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.12);
+}
+
+.nav-link{
+    font-size: 1.15rem;
+    color: #111;
+    font-weight: 500;
+}
+
+.nav-link:hover{
+    color: #29bb55;
+}
+
+.btn-primary{
+    background: linear-gradient(90deg,#1cd13a,#8b5cf6);
+    border: none;
+    padding: 10px 24px;
+    font-weight: 600;
+}

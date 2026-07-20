@@ -1,0 +1,711 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/navbar.css">
+    <link rel="stylesheet" href="Styles/separator.css">
+    <link rel="stylesheet" href="Styles/hero.css">
+    <link rel="stylesheet" href="Styles/trust.css">
+    <link rel="stylesheet" href="Styles/impact.css">
+    <link rel="stylesheet" href="Styles/tri.css">
+    <link rel="stylesheet" href="Styles/signaler.css">
+    <link rel="stylesheet" href="Styles/apprendre.css">
+    <link rel="stylesheet" href="Styles/quiz.css">
+    <link rel="stylesheet" href="Styles/footer.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom" id="mainNav">
+        <div class="container-fluid px-4">
+
+            <!-- Logo (début) -->
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-dark" href="#">
+                <img src="assets/logo.svg" alt="Logo" height="60">
+                <span class="d-none d-sm-inline fs-4"></span>
+            </a>
+
+            <!-- Bouton Hamburger -->
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Contenu -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <!-- Liens (milieu - centrés avec mx-auto) -->
+                <ul class="navbar-nav mx-auto gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#pourquoi">Agissons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#signaler">signaler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#apprendre">Apprendre à trier</a>
+                    </li>
+                   
+                </ul>
+
+
+                <!-- Bouton (fin) -->
+                <div class="mt-3 mt-lg-0">
+                    <a href="pages/connexion.html">
+                        <button class="btn btn-success btn-sm px-5 py-3 rounded-pill">
+                            Commencer <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <section class="hero">
+
+
+        <h1>
+            Ensemble, faisons de nos rues
+            <span>un espace plus propre.</span>
+        </h1>
+
+        <p>
+            Découvrez les bonnes pratiques de tri des déchets,
+            sensibilisez-vous aux gestes écologiques et participez
+            à la protection de l'environnement en République
+            Démocratique du Congo.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn-primary">Commencer</a>
+            <a href="#" class="btn-secondary">En savoir plus</a>
+        </div>
+
+    </section>
+
+    <section class="py-5 bg-white overflow-hidden">
+
+        <div class="container text-center">
+
+            <p class="text-secondary fw-semibold mb-4">
+                Ils nous font confiance
+            </p>
+
+            <div class="logo-slider">
+
+                <div class="logo-track">
+
+                    <!-- Premier groupe -->
+                    <img src="./assets/logo-kinshasa.png" alt="">
+                    <img src="./assets/unikin-logo.png" alt="">
+                    <img src="./assets/minidev.png" alt="">
+                    <img src="./assets/minisdeve.png" alt="">
+
+
+                    <!-- Duplication pour boucle infinie -->
+                    <img src="./assets/logo-kinshasa.png" alt="">
+                    <img src="./assets/unikin-logo.png" alt="">
+                    <img src="./assets/minidev.png" alt="">
+                    <img src="./assets/minisdeve.png" alt="">
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="impact">
+
+        <div class="container" id="pourquoi">
+
+            <div class="impact-title">
+
+                <h2>Chaque déchet jeté aujourd'hui façonne le Congo de demain.</h2>
+            </div>
+
+            <!-- Etage 1 -->
+            <div class="impact-row">
+
+                <div class="impact-number">
+                    <h3>+2 milliards</h3>
+                    <span>de tonnes de déchets produits chaque année dans le monde.</span>
+                </div>
+
+                <div class="impact-text">
+                    <p>
+                        Une grande partie de ces déchets finit dans les rues,
+                        les rivières ou les décharges sauvages. Sans tri ni
+                        collecte efficace, leur impact s'étend sur plusieurs
+                        générations.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Etage 2 -->
+            <div class="impact-row reverse">
+
+                <div class="impact-text">
+                    <p>
+                        Les plastiques, les déchets électroniques et les produits
+                        chimiques contaminent les sols, les eaux et mettent en
+                        danger la biodiversité ainsi que la santé des populations.
+                    </p>
+                </div>
+
+                <div class="impact-number">
+                    <h3>Des siècles</h3>
+                    <span>pour que certains déchets disparaissent naturellement.</span>
+                </div>
+
+            </div>
+
+            <!-- Etage 3 -->
+            <div class="impact-row">
+
+                <div class="impact-number">
+                    <h3>Le changement commence ici.</h3>
+                </div>
+
+                <div class="impact-text">
+
+                    <p>
+                        Comprendre l'impact des déchets est la première étape.
+                        Découvrez comment le tri, le recyclage et les gestes
+                        quotidiens peuvent protéger l'environnement en RDC.
+                    </p>
+
+                    <a href="pages/article.html" class="impact-btn">
+                        Lire l'article
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- separator-
+ <section class="separator">
+  <div class="wave"></div>
+</section>
+separator-->
+    <section class="sorting-section">
+
+        <div class="container">
+
+            <div class="text-center sorting-header">
+
+
+
+                <h2>
+                    Chaque déchet a sa place.
+                </h2>
+
+                <p>
+                    Quelques gestes simples suffisent pour protéger notre environnement
+                    et construire une République Démocratique du Congo plus propre.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Carte -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="sorting-card">
+
+                        <img src="./assets/plastic.jpg" alt="Plastique">
+
+                        <div class="sorting-content">
+
+                            <h3>Déchets plastiques</h3>
+
+                            <p>
+                                Bouteilles, sachets, emballages...
+                                Déposez-les dans les bacs destinés au plastique.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Carte -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="sorting-card">
+
+                        <img src="./assets/recycle paper.jpg" alt="Papier">
+
+                        <div class="sorting-content">
+
+                            <h3>Papier & Carton</h3>
+
+                            <p>
+                                Journaux, cartons et cahiers peuvent être recyclés
+                                plusieurs fois.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Carte -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="sorting-card">
+
+                        <img src="./assets/recycle verre.jpg" alt="Verre">
+
+                        <div class="sorting-content">
+
+                            <h3>Verre</h3>
+
+                            <p>
+                                Les bouteilles et bocaux en verre peuvent être
+                                réutilisés ou recyclés.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Carte -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="sorting-card">
+
+                        <img src="./assets/organic.jpg" alt="Organique">
+
+                        <div class="sorting-content">
+
+                            <h3>Déchets organiques</h3>
+
+                            <p>
+                                Les restes alimentaires peuvent être transformés
+                                en compost naturel.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Carte -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="sorting-card">
+
+                        <img src="./assets/elctro.jpg" alt="Électronique">
+
+                        <div class="sorting-content">
+
+                            <h3>Déchets électroniques</h3>
+
+                            <p>
+                                Ne les jetez jamais dans la rue.
+                                Déposez-les dans un point de collecte spécialisé.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Carte -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="sorting-card">
+
+                        <img src="./assets/Kinshasasec.jpg" alt="Ville propre">
+
+                        <div class="sorting-content">
+
+                            <h3>Préservons nos villes</h3>
+
+                            <p>
+                                Trier ses déchets est un geste simple qui protège
+                                nos quartiers et nos rivières.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="eco-quiz">
+
+        <div class="container">
+
+            <div class="quiz-header text-center">
+
+                <span class="quiz-tag">
+                    Quiz écologique
+                </span>
+
+                <h2>
+                    Testez vos connaissances sur le tri des déchets.
+                </h2>
+
+                <p>
+                    Une seule question. Une minute. Un geste pour mieux protéger
+                    notre environnement.
+                </p>
+
+            </div>
+
+            <div class="quiz-card">
+
+                <span class="question-number">
+                    Question 01
+                </span>
+
+                <h3>
+                    Dans quel bac doit-on jeter une bouteille en plastique vide ?
+                </h3>
+
+                <div class="answers">
+
+                    <button class="answer wrong">
+                        Déchets organiques
+                    </button>
+
+                    <button class="answer correct">
+                        Bac plastique
+                    </button>
+
+                    <button class="answer wrong">
+                        Verre
+                    </button>
+
+                    <button class="answer wrong">
+                        Déchets électroniques
+                    </button>
+
+                </div>
+
+                <div class="quiz-result">
+
+                    <h4>✔ Bonne réponse !</h4>
+
+                    <p>
+                        Les bouteilles en plastique doivent être déposées dans le
+                        bac réservé aux plastiques afin d'être recyclées.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="report-section">
+
+        <div class="container">
+
+            <div class="report-card text-center">
+
+
+
+                <h2>
+                    Vous avez repéré un dépôt sauvage de déchets ?
+                </h2>
+
+                <p>
+                    Prenez une photo, indiquez la localisation et envoyez votre
+                    signalement. Ensemble, nous pouvons contribuer à garder les
+                    rues, les quartiers et les espaces naturels de la RDC propres.
+                </p>
+
+                <a href="pages/connexion.html" class="report-btn" id="signaler">
+                    Signaler un problème
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="learn">
+
+        <div class="container">
+
+            <div class="learn-heading text-center">
+
+            
+
+                <h2>
+                    Trier ses déchets est plus simple qu'on ne le pense.
+                </h2>
+
+                <p>
+                    Quelques gestes suffisent pour réduire la pollution et préserver
+                    durablement notre environnement.
+                </p>
+
+            </div>
+
+            <div class="learn-grid">
+
+                <!-- Etape 1 -->
+
+                <article class="learn-card">
+
+                    <div class="learn-image">
+
+                        <img src="./assets/oberser.jpg" alt="Observer le déchet">
+
+                    </div>
+
+                    <span class="step">01</span>
+
+                    <h3>Observer</h3>
+
+                    <p>
+                        Regardez la nature du déchet. Est-il en plastique,
+                        en verre, en papier ou organique ?
+                    </p>
+
+                </article>
+
+                <!-- Etape 2 -->
+
+                <article class="learn-card">
+
+                    <div class="learn-image">
+
+                        <img src="./assets/typesoftrash.jpg" alt="Séparer">
+
+                    </div>
+
+                    <span class="step">02</span>
+
+                    <h3>Séparer</h3>
+
+                    <p>
+                        Évitez de mélanger plusieurs catégories de déchets
+                        afin de faciliter leur recyclage.
+                    </p>
+
+                </article>
+
+                <!-- Etape 3 -->
+
+                <article class="learn-card">
+
+                    <div class="learn-image">
+
+                        <img src="./assets/trashbin.jpg" alt="Déposer">
+
+                    </div>
+
+                    <span class="step">03</span>
+
+                    <h3>Déposer</h3>
+
+                    <p>
+                        Utilisez le bac ou le point de collecte correspondant
+                        à votre type de déchet.
+                    </p>
+
+                </article>
+
+                <!-- Etape 4 -->
+
+                <article class="learn-card" id="apprendre">
+
+                    <div class="learn-image">
+
+                        <img src="./assets/Kinshasa capital.jpg" alt="Nature">
+
+                    </div>
+
+                    <span class="step">04</span>
+
+                    <h3>Préserver</h3>
+
+                    <p>
+                        Chaque geste compte. Ensemble nous protégeons
+                        les rues, les rivières et les espaces verts.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <!-- Logo -->
+
+                <div class="col-lg-4">
+
+                    <a href="#" class="footer-logo">
+
+                        <img src="./assets/logo.svg" alt="Logo">
+
+
+                    </a>
+
+                    <p class="footer-description">
+
+                        Ensemble, construisons une République Démocratique du Congo
+                        plus propre grâce au tri des déchets, à la sensibilisation
+                        citoyenne et au signalement des dépôts sauvages.
+
+                    </p>
+
+                </div>
+
+                <!-- Navigation -->
+
+                <div class="col-6 col-lg-2">
+
+                    <h4>Navigation</h4>
+
+                    <ul>
+
+                        <li><a href="#">Accueil</a></li>
+
+                        <li><a href="#">Articles</a></li>
+
+                        <li><a href="#">Apprendre</a></li>
+
+                        <li><a href="#">Signaler</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Ressources -->
+
+                <div class="col-6 col-lg-2">
+
+                    <h4>Ressources</h4>
+
+                    <ul>
+
+                        <li><a href="#">Guide du tri</a></li>
+
+                        <li><a href="#">FAQ</a></li>
+
+                        <li><a href="#">Blog</a></li>
+
+                        <li><a href="#">Carte</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+
+                <div class="col-lg-4">
+
+                    <h4>Restons connectés</h4>
+
+                    <p>
+
+                        Recevez les dernières actualités et les conseils pour adopter
+                        des gestes écologiques au quotidien.
+
+                    </p>
+
+                    
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 EcoRDC. Tous droits réservés.
+
+                </p>
+
+                <div class="footer-links">
+
+                    <a href="#">Confidentialité</a>
+
+                    <a href="#">Conditions</a>
+
+                    <a href="#">Cookies</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    const answers = document.querySelectorAll(".answer");
+    const result = document.querySelector(".quiz-result");
+
+    result.style.display = "none";
+
+    answers.forEach(answer => {
+
+        answer.onclick = () => {
+
+           window.location.href = "./pages/connexion.html";
+
+        };
+    });
+</script>
+
+</html>
