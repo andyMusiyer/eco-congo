@@ -1,3 +1,7 @@
+//ATTENTION J'AI PAS UTILISÉ LES FICHIERS D'ENVIRONNEMENT PARCE QUE NOUS UTILISONS DES DONNÉES FICTIVES 
+
+
+
 <?php
 session_start();
 header('Content-Type: application/json');
